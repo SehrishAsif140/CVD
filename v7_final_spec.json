@@ -1,0 +1,11 @@
+{
+  "threshold_raw_score": 0.5091494318173767,
+  "ensemble_weights": {
+    "random_forest": 0.20079678559892863,
+    "xgboost": 0.26642127235505464,
+    "lightgbm": 0.2650431469057376,
+    "catboost": 0.26773879514027904
+  },
+  "platt_slope": 1.1047743908049534,
+  "platt_intercept": -2.279710985027213
+}
